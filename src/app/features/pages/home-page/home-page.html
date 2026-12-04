@@ -1,32 +1,65 @@
-<header class="header">
-  <h1>Darčekový E-shop</h1>
+<header class="top-bar">
+  <div class="logo">Darčekový E-shop</div>
+
+  <nav>
+    <a href="#">
+      <mat-icon>home</mat-icon>
+      <span>Domov</span>
+    </a>
+
+    <a href="#">
+      <mat-icon>category</mat-icon>
+      <span>Kategórie</span>
+    </a>
+
+    <a href="#">
+      <mat-icon>shopping_cart</mat-icon>
+      <span>Košík</span>
+    </a>
+
+    <a href="#">
+      <mat-icon>call</mat-icon>
+      <span>Kontakt</span>
+    </a>
+  </nav>
 </header>
 
 <section class="hero">
-  <h2>Originálne darčeky pre každú príležitosť</h2>
-  <p>Narodeniny, meniny, svadby alebo Vianoce.</p>
+  <div class="hero-overlay">
+    <h1>Originálne darčeky pre každú príležitosť</h1>
+
+    <p>Vyberte si z našej ponuky jedinečných darčekov.</p>
+
+    <button>Prezrieť ponuku</button>
+  </div>
 </section>
 
 <section class="categories">
-
-  <h2>Kategórie</h2>
+  <h2>Kategórie produktov</h2>
 
   <div class="categories-grid">
-
     @for (category of categories; track category.id) {
-
       <div class="category-card">
+        <img [src]="category.image" [alt]="category.name" />
 
-        <img
-          [src]="category.image"
-          [alt]="category.name">
-
-        <h3>{{ category.name }}</h3>
-
+        <div class="category-content">
+          <mat-icon>{{ category.icon }}</mat-icon>
+          <h3>{{ category.name }}</h3>
+        </div>
       </div>
-
     }
-
   </div>
-
 </section>
+
+<section class="about">
+  <h2>O našom obchode</h2>
+
+  <p>
+    Ponúkame široký výber darčekov pre ženy, mužov a deti. Naším cieľom je pomôcť vám nájsť ten
+    správny darček pre každú významnú udalosť.
+  </p>
+</section>
+
+<footer class="footer">
+  <div>© 2026 Darčekový E-shop</div>
+</footer>
