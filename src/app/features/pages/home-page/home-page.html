@@ -1,0 +1,32 @@
+<header class="header">
+  <h1>Darčekový E-shop</h1>
+</header>
+
+<section class="hero">
+  <h2>Originálne darčeky pre každú príležitosť</h2>
+  <p>Narodeniny, meniny, svadby alebo Vianoce.</p>
+</section>
+
+<section class="categories">
+
+  <h2>Kategórie</h2>
+
+  <div class="categories-grid">
+
+    @for (category of categories; track category.id) {
+
+      <div class="category-card">
+
+        <img
+          [src]="category.image"
+          [alt]="category.name">
+
+        <h3>{{ category.name }}</h3>
+
+      </div>
+
+    }
+
+  </div>
+
+</section>
