@@ -2,12 +2,12 @@
   <div class="logo">Darčekový E-shop</div>
 
   <nav>
-    <a href="#">
+    <a (click)="scrollTo('domov')">
       <mat-icon>home</mat-icon>
       <span>Domov</span>
     </a>
 
-    <a href="#">
+    <a (click)="scrollTo('kategorie')">
       <mat-icon>category</mat-icon>
       <span>Kategórie</span>
     </a>
@@ -17,46 +17,39 @@
       <span>Košík</span>
     </a>
 
-    <a href="#">
+    <a (click)="scrollTo('kontakt')">
       <mat-icon>call</mat-icon>
       <span>Kontakt</span>
     </a>
   </nav>
 </header>
 
-<section class="hero">
+<section id="domov" class="hero">
   <div class="hero-overlay">
     <h1>Originálne darčeky pre každú príležitosť</h1>
-
     <p>Vyberte si z našej ponuky jedinečných darčekov.</p>
-
-    <button>Prezrieť ponuku</button>
+    <button (click)="scrollTo('kategorie')">Prezrieť ponuku</button>
   </div>
 </section>
 
-<section class="categories">
+<section id="kategorie" class="categories">
   <h2>Kategórie produktov</h2>
 
   <div class="categories-grid">
     @for (category of categories; track category.id) {
-     <div
-  class="category-card"
-  [routerLink]="category.route">
+      <div class="category-card" [routerLink]="category.route">
+        <img [src]="category.image" [alt]="category.name" />
 
-  <img [src]="category.image" [alt]="category.name">
-
-  <div class="category-content">
-    <mat-icon>{{ category.icon }}</mat-icon>
-    <h3>{{ category.name }}</h3>
-  </div>
-
-</div>
+        <div class="category-content">
+          <mat-icon>{{ category.icon }}</mat-icon>
+          <h3>{{ category.name }}</h3>
+        </div>
+      </div>
     }
   </div>
 </section>
 
-
-<section class="about">
+<section id="kontakt" class="about">
   <h2>O našom obchode</h2>
 
   <p>
