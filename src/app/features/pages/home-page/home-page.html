@@ -39,17 +39,22 @@
 
   <div class="categories-grid">
     @for (category of categories; track category.id) {
-      <div class="category-card">
-        <img [src]="category.image" [alt]="category.name" />
+     <div
+  class="category-card"
+  [routerLink]="category.route">
 
-        <div class="category-content">
-          <mat-icon>{{ category.icon }}</mat-icon>
-          <h3>{{ category.name }}</h3>
-        </div>
-      </div>
+  <img [src]="category.image" [alt]="category.name">
+
+  <div class="category-content">
+    <mat-icon>{{ category.icon }}</mat-icon>
+    <h3>{{ category.name }}</h3>
+  </div>
+
+</div>
     }
   </div>
 </section>
+
 
 <section class="about">
   <h2>O našom obchode</h2>

@@ -1,0 +1,88 @@
+<header class="top-bar">
+
+  <div class="logo">
+    Darčekový E-shop
+  </div>
+
+  <nav>
+
+    <a routerLink="/">
+      <mat-icon>home</mat-icon>
+      <span>Domov</span>
+    </a>
+
+    <a href="#">
+      <mat-icon>category</mat-icon>
+      <span>Kategórie</span>
+    </a>
+
+    <a href="#">
+      <mat-icon>shopping_cart</mat-icon>
+      <span>Košík</span>
+    </a>
+
+    <a href="#">
+      <mat-icon>call</mat-icon>
+      <span>Kontakt</span>
+    </a>
+
+  </nav>
+
+</header>
+
+<section class="page-banner">
+
+  <div class="overlay">
+
+    <h1>Darčeky pre mužov</h1>
+
+    <p>
+      Originálne darčeky pre otca,
+      manžela, priateľa alebo kolegu.
+    </p>
+
+  </div>
+
+</section>
+
+<section class="products-section">
+
+  <h2>Vybrané produkty</h2>
+
+  <div class="products-grid">
+
+    @for(product of products; track product.id) {
+
+      <div class="product-card">
+
+        <img
+          [src]="product.image"
+          [alt]="product.name">
+
+        <div class="product-content">
+
+          <h3>{{ product.name }}</h3>
+
+          <p>{{ product.description }}</p>
+
+          <span class="price">
+            {{ product.price }} €
+          </span>
+
+          <button>
+            Pridať do košíka
+          </button>
+
+        </div>
+
+      </div>
+
+    }
+
+  </div>
+
+</section>
+
+<footer class="footer">
+  © 2026 Darčekový E-shop
+</footer>
