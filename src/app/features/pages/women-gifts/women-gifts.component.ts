@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
+import { RouterLink } from '@angular/router';
 
 interface Product {
   id: number;
@@ -12,7 +13,7 @@ interface Product {
 @Component({
   selector: 'app-women-gifts',
   standalone: true,
-  imports: [MatIconModule],
+  imports: [MatIconModule, RouterLink],
 templateUrl: './women-gifts.component.html',
   styleUrl: './women-gifts.component.css'
 })
@@ -28,7 +29,7 @@ export class WomenGiftsComponent {
     },
     {
       id: 2,
-      name: 'Voňavá sviečka premium',
+      name: 'Voňavá sviečka',
       price: 14.99,
       image: 'obrázky/zena-produkt-2.jpg',
       description: 'Prémiová sviečka s jemnou vôňou vanilky.'

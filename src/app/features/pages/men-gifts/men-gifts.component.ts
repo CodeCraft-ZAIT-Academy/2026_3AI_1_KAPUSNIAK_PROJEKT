@@ -24,14 +24,14 @@ export class MenGiftsComponent {
       id: 1,
       name: 'Whisky darčekový set',
       price: 49.99,
-      image: 'obrazky/muz-produkt-1.jpg',
+      image: 'obrázky/muz-produkt-1.jpg',
       description: 'Luxusný darčekový set pre milovníkov kvalitnej whisky.'
     },
     {
       id: 2,
       name: 'Kožená peňaženka',
       price: 24.99,
-      image: 'obrazky/muz-produkt-2.jpg',
+      image: 'obrázky/muz-produkt-2.jpg',
       description: 'Elegantná pánska peňaženka z pravej kože.'
     }
   ];

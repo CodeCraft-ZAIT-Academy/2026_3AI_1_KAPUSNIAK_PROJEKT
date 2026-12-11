@@ -27,14 +27,14 @@ export class BirthdayGiftsComponent {
       id: 1,
       name: 'Narodeninový darčekový box',
       price: 29.99,
-      image: 'obrazky/birthday-produkt-1.jpg',
+      image: 'obrázky/birthday-produkt-1.jpg',
       description: 'Originálny darčekový box vhodný na každú oslavu.'
     },
     {
       id: 2,
       name: 'Personalizovaný hrnček',
       price: 16.99,
-      image: 'obrazky/birthday-produkt-2.jpg',
+      image: 'obrázky/birthday-produkt-2.jpg',
       description: 'Hrnček s vlastným menom alebo venovaním.'
     }
   ];

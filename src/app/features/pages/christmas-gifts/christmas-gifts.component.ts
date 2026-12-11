@@ -27,14 +27,14 @@ export class ChristmasGiftsComponent {
       id: 1,
       name: 'Vianočný darčekový balík',
       price: 34.99,
-      image: 'obrazky/vianoce-produkt-1.jpg',
+      image: 'obrázky/vianoce-produkt-1.jpg',
       description: 'Elegantný vianočný balík plný sladkostí.'
     },
     {
       id: 2,
       name: 'Vianočný hrnček s menom',
       price: 12.99,
-      image: 'obrazky/vianoce-produkt-2.jpg',
+      image: 'obrázky/vianoce-produkt-2.jpg',
       description: 'Originálny hrnček pod stromček.'
     }
   ];
